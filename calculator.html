@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>calculator</title>
+        </head>
+        <body>
+            <h2>Simple Calculator</h2>
+            <p id="result"></p>
+            <script>
+        let a=10,b=20,result;
+let value=prompt("enter 1 for addition, 2 for subtraction,3 for multiplication,4 for division");
+function addition(x,y){
+    return x+y;
+}
+function subtraction(x,y){
+    return x-y;
+}
+function multiplication(x,y){
+    return x*y;
+}
+function division(x,y){
+    return x/y;
+}
+if(value=="1"){
+     result=addition(a,b);
+    console.log("The result is",result);
+}
+else if(value=="2"){
+     result=subtraction(a,b);
+    console.log("The result is",result);
+}
+else if(value=="3"){
+     result=multiplication(a,b);
+    console.log("The result is",result);
+}
+else if(value=="4"){
+     result=division(a,b);
+    console.log("The result is",result);
+}
+else{
+    console.log("operation not performed");
+}
+        document.getElementById("result").innerText = "The result is: " + result;
+        </script>
+    </body>
+</html>
